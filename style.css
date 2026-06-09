@@ -1,0 +1,273 @@
+/* Grundlegendes Layout */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f8;
+    color: #1f2937;
+    line-height: 1.6;
+}
+
+a {
+    color: #12588c;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #0f4c81;
+    color: #fff;
+}
+
+.logo a {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.main-nav a {
+    margin-left: 1.5rem;
+    color: #fff;
+    font-weight: 500;
+}
+
+.hero {
+    padding: 4rem 2rem;
+    background: linear-gradient(135deg, #0f4c81 0%, #1d73b8 100%);
+    color: #fff;
+    text-align: center;
+}
+
+.hero-text {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    margin-bottom: 1rem;
+    font-size: clamp(2.2rem, 3vw, 3.5rem);
+}
+
+.hero p {
+    margin-bottom: 1.5rem;
+    font-size: 1.05rem;
+}
+
+.button {
+    display: inline-block;
+    padding: 0.9rem 1.8rem;
+    background-color: #ffd065;
+    color: #1f2937;
+    border-radius: 999px;
+    font-weight: 600;
+}
+
+main {
+    padding: 2rem;
+}
+
+.services,
+.about-teaser,
+.page-header,
+.content-block,
+.contact-grid {
+    margin-bottom: 1.4rem;
+}
+
+.services h2,
+.page-header h1,
+.content-block h2,
+.contact-card h2 {
+    margin-bottom: 0.95rem;
+    color: #0f4c81;
+}
+
+.page-header,
+.content-block {
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.page-header {
+    padding: 1.75rem;
+}
+
+.content-block {
+    padding: 1.5rem;
+}
+
+.page-header p,
+.content-block p,
+.service-card p,
+.teaser-item p {
+    margin: 0 0 0.9rem;
+}
+
+.content-block ul {
+    margin: 0 0 0.9rem 1.25rem;
+}
+
+.content-block li {
+    margin-bottom: 0.6rem;
+}
+
+.service-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.service-card,
+.contact-card {
+    display: block;
+    background-color: #fff;
+    padding: 1.5rem;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(31, 41, 55, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px rgba(31, 41, 55, 0.15);
+}
+
+.service-card h3 {
+    margin-top: 0;
+}
+
+.teaser-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+}
+
+.teaser-item {
+    flex: 1 1 220px;
+    background-color: #fff;
+    padding: 1.5rem;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(31, 41, 55, 0.08);
+}
+
+.about-teaser ul {
+    list-style: none;
+    padding: 0;
+}
+
+.about-teaser li {
+    margin-bottom: 0.8rem;
+    padding-left: 1.2rem;
+    position: relative;
+}
+
+.about-teaser li:before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: #0f4c81;
+}
+
+.page-header {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(31, 41, 55, 0.06);
+}
+
+.page-header p {
+    margin: 0.5rem 0 0;
+}
+
+.content-block {
+    background-color: #fff;
+    padding: 1.8rem;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(31, 41, 55, 0.06);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.contact-form-card form {
+    display: grid;
+    gap: 1rem;
+}
+
+.contact-form-card label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.35rem;
+}
+
+.contact-form-card input,
+.contact-form-card textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font: inherit;
+}
+
+.contact-form-card button {
+    width: fit-content;
+    padding: 0.95rem 1.6rem;
+    border: none;
+    background-color: #0f4c81;
+    color: #fff;
+    border-radius: 999px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.site-footer {
+    padding: 1.5rem 2rem;
+    text-align: center;
+    background-color: #0f4c81;
+    color: #fff;
+}
+
+.site-footer a {
+    color: #ffd065;
+}
+
+@media (max-width: 768px) {
+    .site-header,
+    .hero,
+    main,
+    .site-footer {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .main-nav {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+        margin-top: 1rem;
+    }
+
+    .hero {
+        text-align: left;
+        padding: 3rem 1rem;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
